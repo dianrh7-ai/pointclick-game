@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi and the Midnight Pantry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>Mochi and the Midnight Pantry</h1>
+    <div id="objective"></div>
+    <div id="hud">
+      <span id="progress"></span>
+      <button id="muteBtn" type="button">Sound: On</button>
+      <button id="pauseBtn" type="button">Pause</button>
+    </div>
+  </header>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <footer>
+    A point-and-click adventure. Click a hotspot — Mochi walks over and uses it.
+    Click an inventory item, then a hotspot, to use the item. Keys: 1–5 select an item, M mute, P pause.
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
